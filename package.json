@@ -53,7 +53,7 @@
     "compression": "1.8.2",
     "cookie-parser": "1.4.7",
     "diff": "9.0.0",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "drizzle-orm": "0.45.4",
     "express": "5.3.0",
     "github-slugger": "2.0.0",
