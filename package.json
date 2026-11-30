@@ -61,7 +61,7 @@
     "jose": "6.2.15",
     "micromark-util-normalize-identifier": "2.0.1",
     "micromark-util-sanitize-uri": "2.0.1",
-    "nestjs-pino": "5.3.1",
+    "nestjs-pino": "5.3.2",
     "nestjs-zod": "5.5.0",
     "openid-client": "6.9.1",
     "pino": "10.4.0",
